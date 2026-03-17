@@ -17,16 +17,16 @@ The instructions below explain how to create a Server-to-Server OAuth app, which
 1. Click **Develop → Build App** (top-right corner).
 2. Choose **Server-to-Server OAuth** and click **Create**.
 3. Enter:
-    **- App Name** (e.g., “Python Zoom API Integration”)
-    **- Company Name** and **Developer Contact Info**
+    - **App Name** (e.g., “Python Zoom API Integration”)
+    - **Company Name** and **Developer Contact Info**
 4. Click **Continue**.
 <br><br>
 
 ## 🔐 Step 3: Configure App Credentials
 1. Zoom automatically generates:
-    **- Account ID**
-    **- Client ID**
-    **- Client Secret**
+    - **Account ID**
+    - **Client ID**
+    - **Client Secret**
 2. Copy these values — you’ll need them in your Python script.
    _(Keep them secure; treat them like passwords.)_
 <br><br>
@@ -35,9 +35,9 @@ The instructions below explain how to create a Server-to-Server OAuth app, which
 1. Go to the **Scopes** tab.
 2. Click **Add Scopes** and select the API permissions your script needs.
     Examples:
-    - meeting:read:admin – read meeting details
-    - user:read:admin – list users
-    - phone:read:admin – access phone data
+    - **meeting:read:admin** – read meeting details
+    - **user:read:admin** – list users
+    - **phone:read:admin** – access phone data
 3. Save your changes.
 <br><br>
 
