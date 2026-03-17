@@ -5,6 +5,8 @@ A **Server-to-Server OAuth app** enables you to securely integrate with Zoom API
 
 The instructions below explain how to create a Server-to-Server OAuth app, which credentials will be used by all Python scripts in this library.
 
+
+
 # Creating a Zoom Server-to-Server OAuth App
 
 ## ⚙️ Step 1: Sign in to the Zoom App Marketplace
