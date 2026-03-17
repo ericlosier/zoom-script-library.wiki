@@ -4,8 +4,7 @@ Zoom must authenticate each HTTP request made to the Zoom API. Zoom supports [OA
 A **Server-to-Server OAuth app** enables you to securely integrate with Zoom APIs and get your account owner access token without user interaction. 
 
 The instructions below explain how to create a Server-to-Server OAuth app, which credentials will be used by all Python scripts in this library.
-
-
+<br><br>
 
 # Creating a Zoom Server-to-Server OAuth App
 
