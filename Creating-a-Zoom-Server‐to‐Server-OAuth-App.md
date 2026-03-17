@@ -28,7 +28,7 @@ The instructions below explain how to create a Server-to-Server OAuth app, which
     - **Client ID**
     - **Client Secret**
 2. Copy these values — you’ll need them in your Python script.
-   _(Keep them secure; treat them like passwords.)_
+	_(Keep them secure; treat them like passwords.)_
 <br><br>
 
 ## 🧾 Step 4: Define Scopes (Permissions)
